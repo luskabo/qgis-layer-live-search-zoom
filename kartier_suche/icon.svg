@@ -1,0 +1,8 @@
+<!-- SPDX-License-Identifier: GPL-2.0-or-later; Copyright (c) 2026 Lukas Bofinger -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect x="3" y="3" width="42" height="42" rx="9" fill="#326b59"/>
+  <path d="M11 16l8-5 9 5 9-5v21l-9 5-9-5-8 5z" fill="#fff" opacity=".95"/>
+  <path d="M19 11v21m9-16v21" stroke="#326b59" stroke-width="1.5" opacity=".65"/>
+  <circle cx="27" cy="24" r="7" stroke="#d48539" stroke-width="3.5" fill="#fff"/>
+  <path d="M32 29l8 9" stroke="#d48539" stroke-width="4" stroke-linecap="round"/>
+</svg>

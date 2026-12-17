@@ -1,0 +1,19 @@
+[general]
+name=Layer Live-Suche & Zoom
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+description=Live attribute search and direct map zoom across up to ten configurable vector layers.
+version=1.3.0
+author=Lukas Bofinger
+license=GPL-2.0-or-later
+email=
+about=Search configured attribute fields as you type. Navigate results with the keyboard and zoom directly to features. Adjustable zoom, column visibility and order. German and English interface. No additional Python packages required. / Layerübergreifende Live-Suche mit direktem Zoom.
+homepage=https://github.com/luskabo/qgis-layer-live-search-zoom
+repository=https://github.com/luskabo/qgis-layer-live-search-zoom
+tracker=https://github.com/luskabo/qgis-layer-live-search-zoom/issues
+category=Vector
+tags=search,zoom,attributes,vector,features
+experimental=False
+deprecated=False
+icon=icon.svg
+changelog=1.3.0: German and English UI, exact matches first, safer result navigation, public release.
